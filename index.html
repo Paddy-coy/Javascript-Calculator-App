@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-1">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator with Themes</title>
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="src/output.css">
+  <style>
+    .theme-1 {
+      --bg-main: #40376E;
+      --bg-screen: #102542;
+      --bg-keys: white;
+      --text: #F374AE;
+    }
+    .theme-2 {
+      --bg-main: #e0e0e0;
+      --bg-screen: #ffffff;
+      --bg-keys: #d1d1d1;
+      --text: #6457A6;
+    }
+    .theme-3 {
+      --bg-main: rgb(0, 208, 255);
+      --bg-screen: #3f0071;
+      --bg-keys: #610094;
+      --text: yellow;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text);
+    }
+    .display-screen {
+      background-color: var(--bg-screen);
+      color: var(--text);
+    }
+
+
+    .btn {
+      background-color: var(--bg-keys);
+      color: var(--text);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4 overflow-x-hidden overscroll-contain overflow-y-auto ">
+
+  <!-- Theme Toggle -->
+  <div class="flex items-center space-x-2 mb-4">
+    <span class="font-mono text-amber-800 brightness-200 font-bold">Theme:</span>
+    <button id="theme1" class="px-2 py-1 bg-gray-600 text-white rounded">1</button>
+    <button id="theme2" class="px-2 py-1 bg-gray-600 text-white rounded">2</button>
+    <button id="theme3" class="px-2 py-1 bg-gray-600 text-white rounded">3</button>
+  </div>
+
+  <!-- Calculator -->
+  <div class="w-full max-w-md p-7 rounded-xl shadow-md shadow-fuchsia-500 bg-[#1D3461]">
+    <div class="display-screen text-right p-4 rounded-lg text-5xl font-mono mb-4 h-16 flex items-center justify-end text-green-600">
+      0
+    </div>
+
+    <div class="grid grid-cols-4 sm:grid-cols-4 gap-5 text-4xl font font-serif w-full">
+      <button class="num btn p-4 rounded-lg">7</button>
+      <button class="num btn p-4 rounded-lg">8</button>
+      <button class="num btn p-4 rounded-lg">9</button>
+      <button id="deleteBtn" class="btn p-2 rounded-lg text-3xl">DEL</button>
+
+      <button class="num btn p-4 rounded-lg">4</button>
+      <button class="num btn p-4 rounded-lg">5</button>
+      <button class="num btn p-4 rounded-lg">6</button>
+      <button id="add" class="btn p-4 rounded-lg">+</button>
+
+      <button class="num btn p-4 rounded-lg">1</button>
+      <button class="num btn p-4 rounded-lg">2</button>
+      <button class="num btn p-4 rounded-lg">3</button>
+      <button id="minus" class="btn p-4 rounded-lg">-</button>
+
+      <button id="decimal" class="btn p-4 rounded-lg">.</button>
+      <button class="num btn p-4 rounded-lg">0</button>
+      <button id="divide" class="btn p-4 rounded-lg">/</button>
+      <button id="multiply" class="btn p-4 rounded-lg">x</button>
+
+      <button id="resetBtn" class="col-span-2 btn p-4 rounded-lg">RESET</button>
+      <button id="equalsTo" class="col-span-2 btn p-4 rounded-lg">=</button>
+    </div>
+  </div>
+
+</body>
+</html>
