@@ -100,7 +100,7 @@ equalsTo.addEventListener("click", () => {
     const result = eval(expression) // calculate
     displayScreen.textContent = result // show result
   } catch (error) {
-    displayScreen.textContent = "Error" // if invalid input
+    displayScreen.textContent = "Error"
   }
 })
 
